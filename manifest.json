@@ -1,0 +1,24 @@
+{
+  "id": "text_summarizer_tool",
+  "name": "Generador de Resúmenes de Texto",
+  "description": "Una herramienta que utiliza un modelo especializado para crear resúmenes de textos largos.",
+  "endpoints": [
+    {
+      "type": "function",
+      "name": "summarize_text",
+      "description": "Usa esta herramienta para generar un resumen conciso de un texto o documento proporcionado.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string",
+            "description": "El contenido completo del texto que necesita ser resumido."
+          }
+        },
+        "required": ["text"]
+      },
+      "url": "http://localhost:8000/summarize",
+      "method": "post"
+    }
+  ]
+}
